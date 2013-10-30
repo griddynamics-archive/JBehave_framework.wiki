@@ -1,0 +1,1 @@
+Welcome to the JBehave_framework wiki!
