@@ -1,7 +1,7 @@
 I. Create new Maven project
 ---------------------------
 
-1. **Define `pom.xml` file**
+1. **Define 'pom.xml' file**
 > An example is [here](../tree/fb-DC-mobile/docs/examples/pom.xml).<br>
 > <i><b>Note</b>: `'InsertValueHere'` text should be replaced with company or project specific values.</i>
 <br>
@@ -11,7 +11,7 @@ I. Create new Maven project
 > <i><b>Note</b>: `'InsertValueHere'` text should be replaced with company or project specific values.</i>
 <br>
 
-3. **Create property files in `resources` directory**
+3. **Create property files in 'resources' directory**
 > Examples:<br>
 > – [store.properties](../tree/fb-DC-mobile/docs/examples/store.properties)      (store main URL, HTTP and HTTPS ports)<br>
 > – [pages.properties](../tree/fb-DC-mobile/docs/examples/pages.properties)      (store page URLs and titles)<br>
