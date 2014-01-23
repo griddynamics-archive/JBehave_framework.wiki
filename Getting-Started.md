@@ -45,7 +45,7 @@ Common tests execution parameters are as follows:
 
 ### • Mobile browser & mobile apps
 
-> <i><b>Note</b>: Please make sure you've installed [mobile prerequisites](@ref prerequisites-mobile) first.</i>
+> <i><b>Note</b>: Please make sure you've installed [mobile prerequisites](Prerequisites-:-Mobile) first.</i>
 
 Common tests execution parameters are as follows:<br>
 <pre><code>-Dmobile=android_app -Ddevice=true -Dsuite.all=**/*Suite.java -Dsuite.list=AndroidAppSuite clean test -P runTests</code></pre>
