@@ -26,7 +26,7 @@ I. Create new Maven project
 > b) Describe pages <i>(in new classes that extend `AbstractPage`, then add these classes to Spring context, add URL & titles to <code>pages.properties</code> file).</i><br>
 > c) Develop implementation of project-specific steps <i>(common steps should be re-used from `CommonPageSteps` class).</i>
 
-<br><br>
+<br>
 
 
 II. Run tests
