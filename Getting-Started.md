@@ -25,6 +25,7 @@ I. Create new Maven project
 > a) Write test stories <i>(in Given-When-Then style, find detailed syntax & examples [here](http://jbehave.org/reference/stable/story-syntax.html)).</i><br>
 > b) Describe pages <i>(in new classes that extend `AbstractPage`, then add these classes to Spring context, add URL & titles to <code>pages.properties</code> file).</i><br>
 > c) Develop implementation of project-specific steps <i>(common steps should be re-used from `CommonPageSteps` class).</i>
+
 <br><br>
 
 
