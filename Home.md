@@ -2,5 +2,5 @@
 <br>
 
 Related pages:
-* [Getting Started](./Getting-Started)
+* [Getting Started](./Getting-Started) (both desktop & mobile testing)
 * [Prerequisites : Mobile](./Prerequisites-:-Mobile)
