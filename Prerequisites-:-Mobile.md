@@ -70,7 +70,7 @@
 
 6. Configure Appium for Android<br>
 `cd appium`<br>
-`/usr/local/appium/reset.sh --android --selendroid`
+`/usr/local/appium/reset.sh --android --selendroid --verbose`
 <br>
 
 
