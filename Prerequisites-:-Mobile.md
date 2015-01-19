@@ -37,7 +37,7 @@
 `brew update`<br>
 `brew install ios-webkit-debug-proxy`<br>
 
-4. Install certificates from here<br>
+4. Install certificates from [here](https://www.dropbox.com/s/wh6l8bsffn4w92r/iPhone%20Developer%3A%20Dmitry%20Cheremushkin%20%28W9LKDDBYK5%29.cer?dl=0)and [here](https://www.dropbox.com/s/rm0kjhecdottyhw/iOS%20Developer%3A%20Dmitry%20Cheremushkin%20%28Grid%20Dynamics%20International%2C%20Inc.%29.p12?dl=0) (password: gr1dDynamic$)<br>
 
 
 ***
