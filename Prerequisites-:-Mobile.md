@@ -14,6 +14,9 @@
 <br>
 
 
+***
+
+
 ### iOS-specific
 
 * Update XCode to 5.0.2 or later version & install Command-Line tools<br>
@@ -33,6 +36,13 @@
 `ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go/install)"`<br>
 `brew update`<br>
 `brew install ios-webkit-debug-proxy`<br>
+
+4. Install certificates from here<br>
+
+
+***
+
+
 
 ### Android-specific
 
