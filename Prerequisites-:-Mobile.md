@@ -23,12 +23,11 @@
 
 #### iOS – device setup
 
-1. Enable developer mode for the device:<br>
-connect the device; launch Xcode; then from menu: Windows > Devices (or Organizer if there's no Devices); select the device and click 'Use for Development' button<br>
+1. Enable developer mode for the device — connect the device; launch Xcode; then from menu: Windows > Devices (or Organizer if there's no Devices); select the device and click 'Use for Development' button<br>
 `https://developer.apple.com/`
 <br>
 
-2. Add device GUID to Apple Developer profile (device GUID/identifier can be found in Xcode's Devices (see above) or in iTunes). GUID is 40 chars string, e.g. `d0fd9e15a10f506201f89ceba42a2a8c933393f1` <br>
+2. Add device GUID to Apple Developer profile (device GUID/identifier can be found in Xcode's Devices (see above) or in iTunes). GUID is 40 chars string, e.g. d0fd9e15a10f506201f89ceba42a2a8c933393f1`<br>
 `https://developer.apple.com/`
 <br>
 
