@@ -1,7 +1,7 @@
 ### Common (for both iOS & Android)
 
 1. Install node.js<br>
-`[http://nodejs.org](http://nodejs.org)`
+[`http://nodejs.org`](http://nodejs.org)
 <br>
 
 2. Get Appium framework<br>
@@ -29,7 +29,7 @@
 1. Enable developer mode for the device — connect the device; launch Xcode; then from menu: Windows > Devices (or Organizer if there's no Devices); select the device and click 'Use for Development' button<br>
 
 2. Add device GUID to Apple Developer profile (device GUID/identifier can be found in Xcode's Devices (see above) or in iTunes). GUID is 40 chars string.<br>
-`[https://developer.apple.com/](https://developer.apple.com/)`
+[`https://developer.apple.com/`](https://developer.apple.com/)
 <br>
 
 3. Install ios-webkit-debug-proxy (for testing WebViews)<br>
@@ -38,8 +38,6 @@
 `brew install ios-webkit-debug-proxy`<br>
 
 4. Install certificates from [here](https://www.dropbox.com/s/wh6l8bsffn4w92r/iPhone%20Developer%3A%20Dmitry%20Cheremushkin%20%28W9LKDDBYK5%29.cer?dl=0) and [here](https://www.dropbox.com/s/rm0kjhecdottyhw/iOS%20Developer%3A%20Dmitry%20Cheremushkin%20%28Grid%20Dynamics%20International%2C%20Inc.%29.p12?dl=0) (password: gr1dDynamic$)<br>
-
-5. Install certificates from [here]
 
 
 ***
