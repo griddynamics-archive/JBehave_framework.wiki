@@ -26,7 +26,7 @@
 
 * Configure appium<br>
 `cd /usr/local/appium`<br>
-`./reset.sh --ios`
+`./reset.sh --ios`<br>
 `node ./bin/authorize-ios.js`
 <br>
 
