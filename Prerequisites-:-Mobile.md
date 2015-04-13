@@ -21,6 +21,12 @@
 
 * Update XCode to 5.0.2 or later version & install Command-Line tools<br>
 <i>(when update is started, you can proceed to further steps)</i><br>
+`cd /usr/local/appium`<br>
+`./reset.sh --ios`
+`node ./bin/authorize-ios.js`
+<br>
+
+* Configure appium<br>
 `xcode-select --install`
 <br>
 
