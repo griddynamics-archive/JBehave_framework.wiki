@@ -19,7 +19,9 @@
 
 ### iOS-specific
 
-* Update XCode to 5.0.2 or later version & install Command-Line tools<br>
+* Rename current XCode to XCode-old
+
+* Install latest Xcode version & install Command-Line tools<br>
 <i>(when update is started, you can proceed to further steps)</i><br>
 `xcode-select --install`
 <br>
@@ -36,15 +38,15 @@
 <br>
 
 2. Enable developer mode for the device:<br>
- a) Connect the device<br>
- b) Launch Xcode<br>
- c) Navigate via menu: Windows > Devices (or Organizer if there's no Devices)<br>
- d) Select the device and click 'Use for Development' button<br>
+ a) connect the device<br>
+ b) launch Xcode<br>
+ c) navigate via menu: Windows > Devices (or Organizer if there's no Devices)<br>
+ d) select the device and click 'Use for Development' button<br>
 
 
 3. Enable UI automation on the device:<br>
- a) Settings > Developer > UI Automation > turn 'ON' (iOS 8 only)<br>
- b) Settings > Safari > Advanced > Web Inspector > turn 'ON'
+ a) settings > Developer > UI Automation > turn 'ON' (iOS 8 only)<br>
+ b) settings > Safari > Advanced > Web Inspector > turn 'ON'
 <br>
 
 4. Connect device, and pair it with `idevicepair pair` command<br>
