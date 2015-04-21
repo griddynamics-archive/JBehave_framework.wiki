@@ -45,8 +45,8 @@ b) Install latest Xcode version & install Command-Line tools<br>
 
 
 3. Enable UI automation on the device:<br>
- a) settings > Developer > UI Automation > turn 'ON' (iOS 8 only)<br>
- b) settings > Safari > Advanced > Web Inspector > turn 'ON'
+ a) go to Settings > Developer > UI Automation > turn 'ON' (iOS 8 only)<br>
+ b) go to Settings > Safari > Advanced > Web Inspector > turn 'ON'
 <br>
 
 4. Connect device, and pair it with `idevicepair pair` command<br>
@@ -94,8 +94,8 @@ b) Install latest Xcode version & install Command-Line tools<br>
 #### Android – device setup
 
 * <b>Enable debugging via USB</b><br>
-– On most devices running Android 3.2 or older, you can find the option under <b>`Settings > Applications > Development`</b><br>
-– On Android 4.0 and newer, it's in <b>`Settings > Developer options`</b><br><br>
+– On most devices running Android 3.2 or older, you can find the option under `Settings > Applications > Development`<br>
+– On Android 4.0 and newer, it's in `Settings > Developer options`<br><br>
 <i><b>Note</b>: On Android 4.2 and newer, Developer options is hidden by default.</i><br>
 <i>To make it available, go to Settings > About phone and tap Build number seven times. Return to the previous screen to find Developer options.</i>
 <br>
