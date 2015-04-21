@@ -39,7 +39,7 @@
 
 3. Enable UI automation on the device:<br>
  a) Settings > Developer > UI Automation > turn 'ON' (iOS 8 only)<br>
- b) Settings > Safari > Advanced > Web Inspector > turn 'ON' (iOS 8 only)
+ b) Settings > Safari > Advanced > Web Inspector > turn 'ON'
 <br>
 
 4. Connect device, and pair it with `idevicepair pair` command<br>
