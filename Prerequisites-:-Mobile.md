@@ -35,7 +35,12 @@
 1. Add iOS Developer Account to Xcode via its settings
 <br>
 
-2. Enable developer mode for the device — connect the device; launch Xcode; then from menu: Windows > Devices (or Organizer if there's no Devices); select the device and click 'Use for Development' button<br>
+2. Enable developer mode for the device:<br>
+ a) Connect the device<br>
+ b) Launch Xcode<br>
+ c) Navigate via menu: Windows > Devices (or Organizer if there's no Devices)<br>
+ d) Select the device and click 'Use for Development' button<br>
+
 
 3. Enable UI automation on the device:<br>
  a) Settings > Developer > UI Automation > turn 'ON' (iOS 8 only)<br>
