@@ -32,18 +32,22 @@
 
 #### iOS – device setup
 
-1. Enable developer mode for the device — connect the device; launch Xcode; then from menu: Windows > Devices (or Organizer if there's no Devices); select the device and click 'Use for Development' button<br>
-
-2. Add device GUID to Apple Developer profile (device GUID/identifier can be found in Xcode's Devices (see above) or in iTunes). GUID is 40 chars string.<br>
-[`https://developer.apple.com/`](https://developer.apple.com/)
+1. Add iOS Developer Account to Xcode via its settings
 <br>
 
-3. Install ios-webkit-debug-proxy (for testing WebViews)<br>
+2. Enable developer mode for the device — connect the device; launch Xcode; then from menu: Windows > Devices (or Organizer if there's no Devices); select the device and click 'Use for Development' button<br>
+
+3. Enable UI automation on the device:<br>
+ a) Settings > Developer > UI Automation > turn 'ON' (iOS 8 only)<br>
+ b) Settings > Safari > Advanced > Web Inspector > turn 'ON' (iOS 8 only)
+<br>
+
+4. Connect device, and pair it with `idevicepair pair` command<br>
+
+5. Install ios-webkit-debug-proxy (for testing WebViews)<br>
 `ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go/install)"`<br>
 `brew update`<br>
 `brew install ios-webkit-debug-proxy`<br>
-
-4. Install certificates from [here](https://www.dropbox.com/s/wh6l8bsffn4w92r/iPhone%20Developer%3A%20Dmitry%20Cheremushkin%20%28W9LKDDBYK5%29.cer?dl=0) and [here](https://www.dropbox.com/s/rm0kjhecdottyhw/iOS%20Developer%3A%20Dmitry%20Cheremushkin%20%28Grid%20Dynamics%20International%2C%20Inc.%29.p12?dl=0) (password: gr1dDynamic$)<br>
 
 
 ***
