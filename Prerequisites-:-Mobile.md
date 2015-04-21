@@ -19,9 +19,9 @@
 
 ### iOS-specific
 
-* Rename current XCode to XCode-old
-
-* Install latest Xcode version & install Command-Line tools<br>
+* Verify the latest Xcode is installed, by comparing your version with App Store version. If not:<br>
+a) Rename current XCode to XCode-old<br>
+b) Install latest Xcode version & install Command-Line tools<br>
 <i>(when update is started, you can proceed to further steps)</i><br>
 `xcode-select --install`
 <br>
