@@ -6,7 +6,7 @@
 
 2. Get Appium framework<br>
 `cd ~`<br>
-`git clone https://github.com/appium/appium.git`
+`git clone https://github.com/appium/appium.git -b v1.3.7`
 <br>
 
 3. Move Appium framework to /usr/local/<br>
