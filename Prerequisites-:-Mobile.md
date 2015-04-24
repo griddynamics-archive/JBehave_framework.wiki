@@ -51,9 +51,12 @@ b) Install latest Xcode version & install Command-Line tools<br>
 
 4. Connect device, and pair it with `idevicepair pair` command<br>
 
-5. Install ios-webkit-debug-proxy (for testing WebViews)<br>
+5. Install brew and ideviceinstaller<br>
 `ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go/install)"`<br>
 `brew update`<br>
+`brew install ideviceinstaller`<br>
+
+6. Install ios-webkit-debug-proxy (for testing WebViews)<br>
 `brew install ios-webkit-debug-proxy`<br>
 
 
