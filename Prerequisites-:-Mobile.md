@@ -22,7 +22,7 @@
 * Verify the latest Xcode is installed, by comparing your version with App Store version. If not:<br>
 a) Rename current XCode to XCode-old<br>
 b) Install latest Xcode version & install Command-Line tools<br>
-`xcode-select --install`
+`xcode-select --install` — twice
 <br>
 
 * Configure appium<br>
