@@ -27,6 +27,7 @@ b) Install latest Xcode version & install Command-Line tools<br>
 
 * Configure appium<br>
 `cd /usr/local/appium`<br>
+`mkdir -p ~/.npm`<br>
 `sudo chown -RH $(whoami) ~/.npm`<br>
 `./reset.sh --ios --verbose`<br>
 `node ./bin/authorize-ios.js`
