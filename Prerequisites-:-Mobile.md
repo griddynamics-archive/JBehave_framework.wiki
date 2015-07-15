@@ -30,7 +30,7 @@ b) Install latest Xcode version & install Command-Line tools<br>
 `mkdir -p ~/.npm`<br>
 `sudo chown -RH $(whoami) ~/.npm`<br>
 `./reset.sh --ios --verbose`<br>
-`node ./bin/authorize-ios.js`
+`sudo node ./bin/authorize-ios.js`
 <br>
 
 #### iOS – device setup
